@@ -5,13 +5,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2007.
 # Einars Sprugis <einars8@gmail.com>, 2009.
 # SPDX-FileCopyrightText: 2024 Toms Trasūns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: bovo\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:49+0000\n"
-"PO-Revision-Date: 2024-08-20 18:48+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-23 10:47+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -68,7 +69,7 @@ msgstr "KDE pieci rindā galda spēle"
 #: gui/main.cc:60
 #, kde-format
 msgid "(c) 2002-2007, Aron Boström"
-msgstr "(c) 2002—2007, Aron Boström"
+msgstr "(c) 2002–2007, Aron Boström"
 
 #: gui/main.cc:63
 #, kde-format
@@ -123,7 +124,7 @@ msgstr "Motīvs"
 #: gui/mainwindow.cc:344
 #, kde-format
 msgid "Start a new game to play."
-msgstr "Sākt jaunu spēli."
+msgstr "Sāc jaunu spēli."
 
 #: gui/mainwindow.cc:382
 #, kde-format
